@@ -1,0 +1,11 @@
+{
+  "comfortableui_transition": 1,
+  "name": "Slide up",
+  "duration": 0.6,
+  "a": {
+    "opacity": "1-p"
+  },
+  "b": {
+    "y": "1-easeOut(p)"
+  }
+}

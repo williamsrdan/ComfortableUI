@@ -1,0 +1,22 @@
+{
+  "comfortableui_skin": 1,
+  "name": "Sunrise",
+  "mode": "light",
+  "vars": {
+    "bg": "#fff6ee",
+    "panel": "#ffffff",
+    "panel2": "#fdeee2",
+    "line": "#f0d9c6",
+    "ink": "#2a1d14",
+    "mute": "#6e5646",
+    "faint": "#a08877",
+    "acc": "#e2562a",
+    "acc2": "#e2562a1f",
+    "ok": "#24895a",
+    "warn": "#b07a0c",
+    "bad": "#c23b3b",
+    "blue": "#5a6fd1",
+    "btn": "#2a1d14",
+    "btnink": "#fff6ee"
+  }
+}

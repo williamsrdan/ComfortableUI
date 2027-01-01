@@ -1,0 +1,23 @@
+{
+  "comfortableui_skin": 1,
+  "name": "Ocean",
+  "mode": "dark",
+  "vars": {
+    "bg": "#06121f",
+    "panel": "#0b1c2e",
+    "panel2": "#10263b",
+    "line": "#1d3a55",
+    "ink": "#e4f2ff",
+    "mute": "#98b4cc",
+    "faint": "#62809a",
+    "acc": "#2ec4ff",
+    "acc2": "#2ec4ff26",
+    "ok": "#3fd69b",
+    "warn": "#f2c14e",
+    "bad": "#ff6b6b",
+    "blue": "#8fa8ff",
+    "btn": "#e4f2ff",
+    "btnink": "#06121f"
+  },
+  "css": ".card{border-radius:14px}"
+}

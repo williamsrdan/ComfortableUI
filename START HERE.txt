@@ -1,0 +1,43 @@
+ComfortableUI - START HERE
+==========================
+
+1. EXTRACT FIRST
+   If you are looking at this inside the zip file, right-click the zip and choose "Extract All",
+   then open the extracted folder.
+
+2. DOUBLE-CLICK  Install.bat
+   It will:
+   - check that ComfyUI and the Claude desktop app are installed (and help you get them if not),
+   - start ComfyUI and Claude for you,
+   - copy the message for Claude and show you the index.html file to drag into Claude,
+   - add a "Start ComfortableUI" shortcut to your desktop.
+
+   Windows may say "Windows protected your PC" because the script is new. Click "More info",
+   then "Run anyway". The scripts are plain text in the app\scripts folder if you want to read them.
+
+3. IN CLAUDE (the setup shows these steps too)
+   - Start a new chat, drag in app\index.html, press Ctrl+V to paste the message, and send.
+   - Open the artifact Claude makes and choose "Install as app".
+   - In ComfortableUI, press "Connect to this PC" and allow access.
+
+EVERY DAY AFTER THAT
+   Double-click "Start ComfortableUI" on your desktop. It starts ComfyUI, then Claude,
+   then ComfortableUI. Your models appear by themselves once ComfyUI is ready.
+
+NO INTERNET?
+   Double-click "ComfortableUI Offline" on your desktop (the setup offers to add it). It opens
+   ComfortableUI without Claude, with all your work. Only Claude-written features are off.
+   Details: app\offline\OFFLINE.md
+
+!! THE STEP PEOPLE MISS: OPEN A BUILD IN COMFYUI !!
+   When ComfyUI opens, its first screen asks which Build to open (for example "Desktop",
+   or your Cloud build). Click one. Until a Build is open, ComfyUI isn't running yet and
+   ComfortableUI can't connect - it will show "ComfyUI isn't connected yet".
+   Once you see ComfyUI's node canvas, ComfortableUI connects by itself within a few
+   seconds. You don't need to restart anything.
+
+PLEASE DON'T
+   Double-click index.html. In a web browser it can't reach ComfyUI or your files.
+
+Not on Windows? Follow the steps in app\README.md instead.
+What to test and how to report it: app\TESTING.md

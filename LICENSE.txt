@@ -1,0 +1,96 @@
+ComfortableUI License, version 1.0
+
+Copyright (c) 2026 WilliamsRDan
+
+"The Software" is ComfortableUI, with its documentation. "Your version" is the
+Software with any changes, or anything that contains a substantial part of it.
+To "share" is to let anyone else have a copy, or use it over a network.
+
+1. PERMISSION
+
+Permission is granted, free of charge, to anyone to use the Software for any
+purpose, paid work included, and to copy, change, merge, publish and share it,
+as long as they follow the conditions below.
+
+2. NOT FOR SALE
+
+This permission does not include the right to Sell the Software or your
+version. "Sell" means providing to others, for a fee or other consideration
+(including fees for hosting, or for consulting or support services related to
+the Software), a product or service whose value derives, entirely or
+substantially, from the functionality of the Software.
+
+Accepting donations is not selling, as long as they are voluntary and nobody
+has to give anything to get the Software, your version, its source code, or
+any part of them, or to get them sooner.
+
+3. THE SAME FREEDOMS FOR EVERYONE
+
+If you share your version, share all of it under this same license, and add no
+further restrictions. Changes you keep to yourself are your own business.
+
+4. OPEN CODE
+
+If you share your version, everyone who can get it must also be able to get
+its complete source code, publicly, free of charge, and for as long as you
+share it. It must be in the form people would use to read, search and change
+it: not minified, scrambled, encrypted or otherwise made hard to follow.
+
+5. CREDITS
+
+If you share the Software or your version:
+
+  a. Keep this license and the copyright notice above in every copy.
+  b. Keep everyone already named in the chain of credits, in CREDITS.md and
+     in the app's own Credits, where people using it can see them.
+  c. If you changed it, add yourself to that chain, say what you changed, and
+     link to the version you started from. Give it a name or a description
+     that shows it is your version, and not an official release.
+
+Credit is not endorsement. Do not suggest that anyone in the chain approves
+of your version unless they say so.
+
+6. WHAT YOU MAKE IS YOURS
+
+This license covers the Software, not what people make with it. Pictures,
+video, sound, writing, 3D models and other results belong to whoever the law
+says they belong to, and may be sold. Models, LoRAs and services have terms
+of their own.
+
+7. WHAT THIS DOES NOT COVER
+
+Skins, presets, transitions, language files, stories and other files used with
+the Software are not your version just because they work with it. Pieces by
+other people inside the Software keep their own licenses, listed in
+app/THIRD-PARTY.md. The ComfyUI bridge that the Software installs inside
+ComfyUI may also be used under the MIT License.
+
+8. IF SOMEONE BREAKS THESE RULES
+
+Anyone who breaks these conditions loses this permission. They get it back if
+they put things right within 30 days of finding out. People who got a copy
+from them keep their own permission, as long as they follow the conditions
+themselves.
+
+9. NO WARRANTY
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+10. TWO REQUESTS
+
+These are requests, not conditions. Nobody loses the permission above for
+doing it another way.
+
+  a. Have a fix or an idea? Please offer it to the official version first, at
+     https://github.com/williamsrdan/ComfortableUI, so everyone gets it. Many
+     things you may miss are already planned or half built, and work that goes
+     in is credited to you.
+  b. If you do share your own version, please call it "ComfortableUI + " and
+     what you added, such as "ComfortableUI + Weather Maps". People can then
+     see at a glance what it is built on and what is different.

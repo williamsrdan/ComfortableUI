@@ -1,0 +1,11 @@
+{
+  "comfortableui_transition": 1,
+  "name": "Diagonal wipe",
+  "duration": 0.9,
+  "mask": {
+    "type": "wipe",
+    "angle": 35,
+    "softness": 0.15,
+    "progress": "easeInOut(p)"
+  }
+}

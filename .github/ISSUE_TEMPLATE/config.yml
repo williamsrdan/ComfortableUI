@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: It worked, or a question
+    url: https://github.com/williamsrdan/ComfortableUI/discussions
+    about: Say what you tried and which graphics card you have
