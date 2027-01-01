@@ -27,7 +27,7 @@ We'd rather show you what's in the works than hide it. These are built, but they
 
 ## Install
 
-Download the zip, extract it, and double-click **Install.bat**. On a Mac or Linux, follow `app/README.md`. You need the Claude desktop app and ComfyUI.
+[Download the zip](https://github.com/williamsrdan/ComfortableUI/archive/refs/heads/main.zip), extract it, and double-click **Install.bat**. On a Mac or Linux, follow `app/README.md`. You need the Claude desktop app and ComfyUI.
 
 The app asks Claude for full access to your computer, because it starts ComfyUI, downloads models and saves your work. [SECURITY.md](SECURITY.md) lists everything it can reach and how to check your copy.
 

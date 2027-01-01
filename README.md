@@ -23,7 +23,7 @@ The full list is in [app/README.md](app/README.md).
 
 You need **[ComfyUI](https://www.comfy.org/download)** and the **[Claude desktop app](https://claude.com/download)**, with a Claude plan that can publish artifacts.
 
-1. Download the zip from **[Releases](https://github.com/williamsrdan/ComfortableUI/releases)** and extract it.
+1. **[Download ComfortableUI](https://github.com/williamsrdan/ComfortableUI/archive/refs/heads/main.zip)** (a zip) and extract it. Opening it without extracting won't work.
 2. **Windows:** double-click **Install.bat** and follow the steps. **Mac or Linux:** see [Install by hand](app/README.md#any-system-by-hand).
 3. In ComfyUI, **open a Build**. ComfortableUI can't connect until you do.
 

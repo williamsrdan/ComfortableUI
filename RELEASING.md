@@ -10,7 +10,7 @@ The app's **Settings → Updates** card reads two things from this GitHub reposi
 1. On GitHub, make a new **public** repository called `ComfortableUI`, without a README. Under **Settings › General › Features**, tick **Discussions**.
 2. Press **uploading an existing file** and drag in everything *inside* the `ComfortableUI` folder. The `.github` folder has to go too; if your computer hides it, turn on hidden files.
 3. Open **Releases › Create a new release**. Under **Choose a tag**, type `v1.1.0` and press **Create new tag**. It must match `APP_VERSION` in the app.
-4. Attach the zip, paste in `RELEASE-NOTES.md`, and tick **Set as a pre-release**.
+4. Paste in `RELEASE-NOTES.md` and tick **Set as a pre-release**. GitHub adds a zip of the files by itself.
 5. Add the SHA-256 of `app/index.html` to the notes (step 4 below).
 
 ## Steps for each release
